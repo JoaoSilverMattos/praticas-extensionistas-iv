@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styleerror.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <div class="login-box">
+        <h1 class="title">Cadastro</h1>
+        <form id="form">
+
+            <div class="input-box">
+                <input type="text" placeholder="Nome Completo" id="nome">
+                <a class="error-text"></a>
+            </div>
+
+            <div class="input-box">
+                <input type="text" placeholder="Email" id="email">
+                <a class="error-text"></a>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Senha" id="senha">
+                <a class="error-text"></a>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Confirme a Senha" id="confirmasenha">
+                <a class="error-text"></a>
+                <button type="submit" class="btn">Entrar</button>
+            
+            </div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

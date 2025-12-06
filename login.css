@@ -1,0 +1,76 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  justify-content: center;
+  align-items: center;
+  padding-top: 250px;
+  transition: 0.5s;
+}
+
+.login-box {
+  border: 1px solid rgba(187, 187, 187, 0.295);
+  width: 25%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 4px rgba(109, 109, 109, 0.74);
+  transition: 0.5s;
+}
+
+.login-box:hover {
+  width: 30%;
+  transition: 0.5s;
+}
+
+.login-box input, .btn {
+  border-radius: 5px;
+  padding: 10px;
+  outline: none;
+  margin-bottom: 10px;
+  width: 80%;
+}
+
+.btn {
+  border: 2px solid;
+}
+
+.btn:hover {
+  border: 2px solid black;
+  color: white;
+  background-color: black;
+  cursor: pointer;
+}
+
+.msg {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+@media only screen and (max-width: 1000px) {
+  .login-box {
+      width: 40%;
+  }
+}
+
+/* --- MOBILE FIRST --- */
+@media (max-width: 768px) {
+  body {
+    padding-top: 60px;
+  }
+
+  .login-box {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .login-box:hover {
+    width: 90%;
+  }
+
+  .login-box input,
+  .btn {
+    width: 100%;
+  }
+}

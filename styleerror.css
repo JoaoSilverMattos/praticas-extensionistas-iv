@@ -1,0 +1,41 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+    position: 250px;
+    padding-top: 250px;
+    transition: 0.5s;
+}
+
+.input-box a {
+    visibility: hidden;
+    font-size: 12px;
+    color: red;
+    text-align: left;
+}
+
+.input-box.error input {
+    border: 2px solid red;
+}
+
+.input-box.error a {
+    visibility: visible;
+}
+
+.error-text {
+    margin-bottom: 5px;
+    margin-top: -8px;
+    font-size: 13px;
+    color: red;
+    visibility: hidden;
+    transition: opacity 0.9s ease, transform 0.4s ease;
+    transform: translateY(-2px);
+}
+
+.input-box.error .error-text {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+}
