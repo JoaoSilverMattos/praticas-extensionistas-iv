@@ -1,13 +1,11 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "API de cadastro e login com Express e MongoDB Atlas",
   "main": "index.js",
   "scripts": {
-
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
-    
+    "start": "node --env-file=.env src/server.js",
+    "dev": "nodemon --exec \"node --env-file=.env\" src/server.js"
   },
   "keywords": [],
   "author": "",
